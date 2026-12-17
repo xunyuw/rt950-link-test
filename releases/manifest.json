@@ -11,5 +11,39 @@
       "RT950-Link-0.9.13-pair2b70449ab560-r23-SHA256SUMS.txt",
       "RT950-Link-0.9.13-pair2b70449ab560.ffw"
     ]
+  },
+  {
+    "dir": "flasher",
+    "tag": "rt950-flasher-v0.9.13-bundle.1",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Flasher 0.9.13 · 含配套中文固件",
+    "prerelease": true,
+    "assets": [
+      "RT950-Flash-zh-0.9.13-win-x64.zip",
+      "SHA256SUMS.txt"
+    ]
+  },
+  {
+    "dir": "tools",
+    "tag": "rt950-tools-v0.9.13-zh.1",
+    "target_commitish": "zh-cn",
+    "name": "RT-950 Pro 中文烧录工具与 Console 0.9.13 · Windows x64",
+    "prerelease": true,
+    "assets": [
+      "RT950-Console-0.9.13-win-x64.zip",
+      "RT950-Flash-zh-0.9.13-win-x64.zip",
+      "SHA256SUMS.txt"
+    ]
+  },
+  {
+    "dir": "link-0-3-1",
+    "tag": "rt950-link-v0.3.1",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Link 0.3.1 · 中文工作台测试版",
+    "prerelease": true,
+    "assets": [
+      "RT950-Link-0.3.1-debug.apk",
+      "RT950-Link-0.3.1-SHA256.txt"
+    ]
   }
 ]
