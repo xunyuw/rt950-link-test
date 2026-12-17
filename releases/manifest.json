@@ -1,0 +1,15 @@
+[
+  {
+    "dir": "r23",
+    "tag": "rt950-link-v0.9.13-pair2b70449ab560-r23",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Link 0.9.13 r23 · FT4、共享蓝牙与 APRS 修复",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-0.9.13-pair2b70449ab560-r23-debug.apk",
+      "RT950-Link-0.9.13-pair2b70449ab560-r23-test-kit.zip",
+      "RT950-Link-0.9.13-pair2b70449ab560-r23-SHA256SUMS.txt",
+      "RT950-Link-0.9.13-pair2b70449ab560.ffw"
+    ]
+  }
+]
