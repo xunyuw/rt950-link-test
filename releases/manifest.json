@@ -1,5 +1,18 @@
 [
   {
+    "dir": "r24",
+    "tag": "rt950-link-v0.9.13-pair0c3919a799f3-r24",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 0.9.13 r24 · 全新品牌、FT4 与共享蓝牙",
+    "prerelease": false,
+    "assets": [
+      "rt950-link-0.9.13-pair0c3919a799f3-r24-debug.apk",
+      "rt950-link-0.9.13-pair0c3919a799f3-r24-test-kit.zip",
+      "rt950-link-0.9.13-pair0c3919a799f3-r24-SHA256SUMS.txt",
+      "rt950-link-0.9.13-pair0c3919a799f3.ffw"
+    ]
+  },
+  {
     "dir": "r23",
     "tag": "rt950-link-v0.9.13-pair2b70449ab560-r23",
     "target_commitish": "zh-cn",
