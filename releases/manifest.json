@@ -1,5 +1,18 @@
 [
   {
+    "dir": "r25",
+    "tag": "rt950-link-v0.9.13-pair50e8cc015730-r25",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 0.9.13 r25 · APRS 历史、统一地图与同步修复",
+    "prerelease": false,
+    "assets": [
+      "rt950-link-0.9.13-pair50e8cc015730-r25-debug.apk",
+      "rt950-link-0.9.13-pair50e8cc015730-r25-test-kit.zip",
+      "rt950-link-0.9.13-pair50e8cc015730-r25-SHA256SUMS.txt",
+      "rt950-link-0.9.13-pair50e8cc015730.ffw"
+    ]
+  },
+  {
     "dir": "r24",
     "tag": "rt950-link-v0.9.13-pair0c3919a799f3-r24",
     "target_commitish": "zh-cn",
