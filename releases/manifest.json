@@ -1,5 +1,29 @@
 [
   {
+    "dir": "v1.0.3",
+    "tag": "rt950-link-v1.0.3",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.0.3 · APRS 发送、地图弹窗、FT8 频点收听与 CW 解码",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.0.3-debug.apk",
+      "RT950-Link-1.0.3-test-kit.zip",
+      "RT950-Link-1.0.3-SHA256SUMS.txt",
+      "rt950-link-1.0.3.ffw"
+    ]
+  },
+  {
+    "dir": "flasher-v1.0.3",
+    "tag": "rt950-flasher-v1.0.3",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Flasher 1.0.3 · 含配套中文固件",
+    "prerelease": true,
+    "assets": [
+      "RT950-Flash-zh-1.0.3-win-x64.zip",
+      "SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.0.2",
     "tag": "rt950-link-v1.0.2",
     "target_commitish": "zh-cn",
