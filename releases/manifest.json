@@ -13,6 +13,17 @@
     ]
   },
   {
+    "dir": "flasher-r25",
+    "tag": "rt950-flasher-v0.9.13-bundle.2",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Flasher 0.9.13 · 含 r25 配套中文固件",
+    "prerelease": true,
+    "assets": [
+      "RT950-Flash-zh-0.9.13-win-x64.zip",
+      "SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "r24",
     "tag": "rt950-link-v0.9.13-pair0c3919a799f3-r24",
     "target_commitish": "zh-cn",
