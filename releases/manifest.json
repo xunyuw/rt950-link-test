@@ -1,5 +1,29 @@
 [
   {
+    "dir": "v1.2.0",
+    "tag": "rt950-link-v1.2.0",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.2.0 · 真实探空仪协议 RS41 / DFM / M10 / M20",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.2.0-debug.apk",
+      "RT950-Link-1.2.0-test-kit.zip",
+      "RT950-Link-1.2.0-SHA256SUMS.txt",
+      "rt950-link-1.2.0.ffw"
+    ]
+  },
+  {
+    "dir": "flasher-v1.2.0",
+    "tag": "rt950-flasher-v1.2.0",
+    "target_commitish": "zh-cn",
+    "name": "RT950 Flasher 1.2.0 · 含配套中文固件",
+    "prerelease": true,
+    "assets": [
+      "RT950-Flash-zh-1.2.0-win-x64.zip",
+      "SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.1.0",
     "tag": "rt950-link-v1.1.0",
     "target_commitish": "zh-cn",
