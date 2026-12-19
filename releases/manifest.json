@@ -5,6 +5,7 @@
     "target_commitish": "zh-cn",
     "name": "rt950-link 1.2.0 · 真实探空仪协议 RS41 / DFM / M10 / M20",
     "prerelease": false,
+    "replace": true,
     "assets": [
       "RT950-Link-1.2.0-debug.apk",
       "RT950-Link-1.2.0-test-kit.zip",
@@ -18,6 +19,7 @@
     "target_commitish": "zh-cn",
     "name": "RT950 Flasher 1.2.0 · 含配套中文固件",
     "prerelease": true,
+    "replace": true,
     "assets": [
       "RT950-Flash-zh-1.2.0-win-x64.zip",
       "SHA256SUMS.txt"

@@ -63,12 +63,30 @@ for item in manifest:
         rel = json.loads(body)
         print('created release', tag, rel['id'], flush=True)
     else:
-        print('release exists', tag, rel['id'], flush=True)
-    existing = asset_names(rel)
+        if item.get('replace'):
+            payload = {
+                'name': item['name'],
+                'body': (folder / 'README.md').read_text(encoding='utf-8'),
+                'prerelease': bool(item.get('prerelease', False)),
+            }
+            code, body = req(f'{API}/releases/{rel["id"]}', method='PATCH',
+                             data=json.dumps(payload).encode(), headers={'Content-Type': 'application/json'})
+            if code != 200:
+                raise RuntimeError(f'PATCH release {tag}: HTTP {code} {body[:300]}')
+            rel = json.loads(body)
+            print('release updated', tag, rel['id'], flush=True)
+        else:
+            print('release exists', tag, rel['id'], flush=True)
+    existing = {a['name']: a for a in rel.get('assets', [])}
     for name in item['assets']:
         if name in existing:
-            print('  asset exists', name, flush=True)
-            continue
+            if not item.get('replace'):
+                print('  asset exists', name, flush=True)
+                continue
+            code, body = req(f'{API}/releases/assets/{existing[name]["id"]}', method='DELETE')
+            if code not in (200, 204):
+                raise RuntimeError(f'delete asset {name}: HTTP {code} {body[:200]}')
+            print('  asset removed for replace', name, flush=True)
         path = folder / name
         data = path.read_bytes()
         ctype = mimetypes.guess_type(name)[0] or 'application/octet-stream'
