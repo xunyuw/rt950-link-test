@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.4.0",
+    "tag": "rt950-link-v1.4.0",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.4.0 · FT8/FT4/JS8 固定频点后台驻守",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.4.0.apk",
+      "RT950-Flash-zh-1.4.0-win-x64.zip",
+      "rt950-link-1.4.0.ffw",
+      "RT950-Link-1.4.0-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.3.0",
     "tag": "rt950-link-v1.3.0",
     "target_commitish": "zh-cn",
