@@ -10,7 +10,8 @@
       "RT950-Flash-zh-1.4.1-win-x64.zip",
       "rt950-link-1.4.1.ffw",
       "RT950-Link-1.4.1-SHA256SUMS.txt"
-    ]
+    ],
+    "replace": true
   },
   {
     "dir": "v1.4.0",
