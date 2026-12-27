@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.9.4",
+    "tag": "rt950-link-v1.9.4",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.4 · 手机工作台改版、数字解码与界面修复",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.4.apk",
+      "RT950-Flash-zh-1.9.4-win-x64.zip",
+      "rt950-link-1.9.4.ffw",
+      "RT950-Link-1.9.4-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.4.1",
     "tag": "rt950-link-v1.4.1",
     "target_commitish": "zh-cn",
@@ -10,8 +23,7 @@
       "RT950-Flash-zh-1.4.1-win-x64.zip",
       "rt950-link-1.4.1.ffw",
       "RT950-Link-1.4.1-SHA256SUMS.txt"
-    ],
-    "replace": true
+    ]
   },
   {
     "dir": "v1.4.0",
