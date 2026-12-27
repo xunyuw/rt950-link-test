@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.9.6",
+    "tag": "rt950-link-v1.9.6",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.6 · HF 短波带扫描与频谱修复",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.6.apk",
+      "RT950-Flash-zh-1.9.6-win-x64.zip",
+      "rt950-link-1.9.6.ffw",
+      "RT950-Link-1.9.6-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.9.5",
     "tag": "rt950-link-v1.9.5",
     "target_commitish": "zh-cn",
