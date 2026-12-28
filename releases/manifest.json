@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.9.7",
+    "tag": "rt950-link-v1.9.7",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.7 · 频谱边界、恢复与瀑布图改进",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.7.apk",
+      "RT950-Flash-zh-1.9.7-win-x64.zip",
+      "rt950-link-1.9.7.ffw",
+      "RT950-Link-1.9.7-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.9.6",
     "tag": "rt950-link-v1.9.6",
     "target_commitish": "zh-cn",
