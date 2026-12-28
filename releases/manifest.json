@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.9.9",
+    "tag": "rt950-link-v1.9.9",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.9 · ACARS 长报文与 H2 坐标、DMR 符号中心采样与工具自动采集",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.9.apk",
+      "RT950-Flash-zh-1.9.9-win-x64.zip",
+      "rt950-link-1.9.9.ffw",
+      "RT950-Link-1.9.9-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.9.8",
     "tag": "rt950-link-v1.9.8",
     "target_commitish": "zh-cn",
