@@ -1,5 +1,18 @@
 [
   {
+    "dir": "v1.9.10",
+    "tag": "rt950-link-v1.9.10",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.10 · hiram 扩展数字解码、CW 频谱与散射模式",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.10.apk",
+      "RT950-Flash-zh-1.9.10-win-x64.zip",
+      "rt950-link-1.9.10.ffw",
+      "RT950-Link-1.9.10-SHA256SUMS.txt"
+    ]
+  },
+  {
     "dir": "v1.9.9",
     "tag": "rt950-link-v1.9.9",
     "target_commitish": "zh-cn",
