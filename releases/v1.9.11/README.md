@@ -1,12 +1,12 @@
 # rt950-link 1.9.11 · DMR 真实信号解码（MLSE）、电台解码屏与每槽位 Decode 解码模式
 
-独立语义版本 `1.9.11`，Android `versionCode 10911`，配套固件构建 `paira5c7ec60e0cf`（Link 协议 1，布局 3）。发布标签为 `rt950-link-v1.9.11`；本 Release 同一批次提供签名 APK、Windows Flasher、独立固件与校验文件。
+独立语义版本 `1.9.11`，Android `versionCode 10911`，配套固件构建 `pairdc942747e9ed`（Link 协议 1，布局 3）。发布标签为 `rt950-link-v1.9.11`；本 Release 同一批次提供签名 APK、Windows Flasher、独立固件与校验文件。
 
 ## 资产
 
-- `RT950-Link-1.9.11.apk`：11,322,841 字节，SHA-256 `51b0d90cb60dd111c20715a05c84a57fd6b2c7a2c420abe59ed22d966c0302a6`。使用原常规版签名证书（SHA-256 `9aa874e7…`）签名的 release APK（非 debuggable），可直接覆盖安装 1.3.0 及之后同证书版本；内置与下方完全一致的配套固件（`paira5c7ec60e0cf`）。
-- `rt950-link-1.9.11.ffw`：1,570,688 字节，SHA-256 `0ad8ddcd06ce1ce2c6534b3c7902ca93f03903e4f7c131025fce885e8dd23f24`。配套固件（标准 `zh` 构建，feature `tx,zh`，无 `sat-predict`），含 DMR MLSE 解码、每槽位 Decode 模式、电台端 Digital 解码屏与编号解码器菜单，以及既有的 FT4/JT4/RTTY/BPSK31/FM-Hell/CW Skim/WWV/Phased/ToneCal 解码、ACARS/DMR/FT8/APRS/SSTV/POCSAG/探空仪与 HF 短波带扫描/频谱；未签名本地构建。
-- `RT950-Flash-zh-1.9.11-win-x64.zip`：16,239,087 字节，SHA-256 `46bedb886d8436f983eb4753d1a9286751fa91e8f01442a242fa3af60a30aa1d`。内含 `RT950-Flash.exe`、同一份 `RT950-Pro-ZH.ffw` 与烧录说明/手册。
+- `RT950-Link-1.9.11.apk`：11,322,829 字节，SHA-256 `682a4a9263e3613e38562b589578df75a19311f3753f51658500aa663de76063`。使用原常规版签名证书（SHA-256 `9aa874e7…`）签名的 release APK（非 debuggable），可直接覆盖安装 1.3.0 及之后同证书版本；内置与下方完全一致的配套固件（`pairdc942747e9ed`）。
+- `rt950-link-1.9.11.ffw`：1,570,688 字节，SHA-256 `68a54f1e1d112a6807e00eff6bf1844bf10bdc883fdea2ff5d6ff4af79356f35`。配套固件（标准 `zh` 构建，feature `tx,zh`，无 `sat-predict`），含 DMR MLSE 解码、每槽位 Decode 模式、电台端 Digital 解码屏与编号解码器菜单，以及既有的 FT4/JT4/RTTY/BPSK31/FM-Hell/CW Skim/WWV/Phased/ToneCal 解码、ACARS/DMR/FT8/APRS/SSTV/POCSAG/探空仪与 HF 短波带扫描/频谱；未签名本地构建。
+- `RT950-Flash-zh-1.9.11-win-x64.zip`：16,239,086 字节，SHA-256 `accf7df0ce29f695822a494d1d1d93ffb0cc492d3565075806d078fb76dff6c5`。内含 `RT950-Flash.exe`、同一份 `RT950-Pro-ZH.ffw` 与烧录说明/手册。
 - `RT950-Link-1.9.11-SHA256SUMS.txt`：以上三项的 SHA-256 清单。
 
 ## 本次更新
@@ -22,8 +22,8 @@
 
 ## 校验与测试
 
-1. 覆盖安装：同一签名证书 `9aa874e7…`，`versionCode 10911`；「关于 → 固件配套」应显示 `1.9.11` / `paira5c7ec60e0cf`。DMR Decode 模式与解码屏需同时烧录配套 `1.9.11` 固件（或使用随包固件）。
-2. 烧录 Flasher 或 `.ffw`：日志应显示 `Ferrite 1.9.11 build paira5c7ec60e0cf (tx, layout 3), UNSIGNED: firmware.btf 953344 B`（镜像 952,692 字节 / 930.4 KB；加 15,832 字节 SSB 补丁与 64 字节头后 969,240 字节 ≤ 970,752 字节上限）。烧录后核对电台 `MENU 0 9 8` 版本行和构建号。
+1. 覆盖安装：同一签名证书 `9aa874e7…`，`versionCode 10911`；「关于 → 固件配套」应显示 `1.9.11` / `pairdc942747e9ed`。DMR Decode 模式与解码屏需同时烧录配套 `1.9.11` 固件（或使用随包固件）。
+2. 烧录 Flasher 或 `.ffw`：日志应显示 `Ferrite 1.9.11 build pairdc942747e9ed (tx, layout 3), UNSIGNED: firmware.btf 953344 B`（镜像 952,692 字节 / 930.4 KB；加 15,832 字节 SSB 补丁与 64 字节头后 969,240 字节 ≤ 970,752 字节上限）。烧录后核对电台 `MENU 0 9 8` 版本行和构建号。
 3. 已验证（打包机）：`ferrite-app --lib` 默认特性 1334 通过/1 忽略；`--features zh,app-hiram,app-wspr,ft8-rf` 1357 通过/1 忽略；`ferrite-core --lib` 588 通过；`ferrite-store --lib` 39 通过；`ferrite-sim --test golden` 17 通过；固件构建 slowcheck/stackcheck/stallcheck/regcheck 通过；Android `assembleRelease` 通过；Console 配套构建通过并与固件 SHA-256 一致；Flasher ZIP 打包、`showcase/build.py` 与 `showcase/prepare_release.py` 签名/包名/版本/双语固件一致性校验通过。
 4. 实机验证（COM5，RT-950 Pro）：Decode=Off 时 DMR 监听请求返回 Busy，无记录；把 Decode 设为 DMR 后电台自行解码（439.950 MHz CC1，30 秒新增 26 条记录）；APRS 模式开启时同样可解码；测试后电台恢复 Home / NFM / Decode Off。解码屏列表/详情与 Android 名称查询的实机检查步骤见 `android/TESTING-1.9.11.md`。
 5. 若 Flasher 提示 `no answer from the bootloader`，请确认选择 USB CH340 串口（不是蓝牙 COM 口），关闭其他占用串口的程序，并在提示的 30 秒内重启电台或按住 SIDE1+SIDE2 进入 bootloader。
