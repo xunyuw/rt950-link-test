@@ -10,7 +10,8 @@
       "RT950-Flash-zh-1.9.10-win-x64.zip",
       "rt950-link-1.9.10.ffw",
       "RT950-Link-1.9.10-SHA256SUMS.txt"
-    ]
+    ],
+    "replace": true
   },
   {
     "dir": "v1.9.9",
