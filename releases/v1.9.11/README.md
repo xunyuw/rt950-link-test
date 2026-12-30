@@ -1,12 +1,12 @@
 # rt950-link 1.9.11 · DMR 真实信号解码（MLSE）、电台解码屏与每槽位 Decode 解码模式
 
-独立语义版本 `1.9.11`，Android `versionCode 10911`，配套固件构建 `pair374c8d748a3a`（Link 协议 1，布局 3）。发布标签为 `rt950-link-v1.9.11`；本 Release 同一批次提供签名 APK、Windows Flasher、独立固件与校验文件。
+独立语义版本 `1.9.11`，Android `versionCode 10911`，配套固件构建 `pair876ba3bc0cbd`（Link 协议 1，布局 3）。发布标签为 `rt950-link-v1.9.11`；本 Release 同一批次提供签名 APK、Windows Flasher、独立固件与校验文件。
 
 ## 资产
 
-- `RT950-Link-1.9.11.apk`：15,730,863 字节，SHA-256 `f0c441afb6589e6717a5952c8e788e73b2cca9ebe6409a10e0d6dade3f3ae511`。使用原常规版签名证书（SHA-256 `9aa874e7…`）签名的 release APK（非 debuggable），可直接覆盖安装 1.3.0 及之后同证书版本；内置与下方完全一致的配套固件（`pair374c8d748a3a`）。
-- `rt950-link-1.9.11.ffw`：1,571,756 字节，SHA-256 `7c036a11a2c500a64061991e03590f6a556df3a300e22701cf8de4a98c413ede`。配套固件（标准 `zh` 构建，feature `tx,zh`，无 `sat-predict`），含 DMR MLSE 解码、每槽位 Decode 模式、电台端 Digital 解码屏与编号解码器菜单，以及既有的 FT4/JT4/RTTY/BPSK31/FM-Hell/CW Skim/WWV/Phased/ToneCal 解码、ACARS/DMR/FT8/APRS/SSTV/POCSAG/探空仪与 HF 短波带扫描/频谱；未签名本地构建。
-- `RT950-Flash-zh-1.9.11-win-x64.zip`：16,239,988 字节，SHA-256 `cfbf3a093c5e347a2f909de5838b6d948539ffd74a9dc979883050a9a1ecebe4`。内含 `RT950-Flash.exe`、同一份 `RT950-Pro-ZH.ffw` 与烧录说明/手册。
+- `RT950-Link-1.9.11.apk`：15,741,143 字节，SHA-256 `7b27ea56f2aae1462a17e23b5a262d956f7e040a38a0d47dea8af1d6b1ab9bef`。使用原常规版签名证书（SHA-256 `9aa874e7…`）签名的 release APK（非 debuggable），可直接覆盖安装 1.3.0 及之后同证书版本；内置与下方完全一致的配套固件（`pair876ba3bc0cbd`）。
+- `rt950-link-1.9.11.ffw`：1,571,756 字节，SHA-256 `131cabd8127a454bcbd7aa2e30b334723dd0b0a7bc225693155913d1bc86627a`。配套固件（标准 `zh` 构建，feature `tx,zh`，无 `sat-predict`），含 DMR MLSE 解码、每槽位 Decode 模式、电台端 Digital 解码屏与编号解码器菜单，以及既有的 FT4/JT4/RTTY/BPSK31/FM-Hell/CW Skim/WWV/Phased/ToneCal 解码、ACARS/DMR/FT8/APRS/SSTV/POCSAG/探空仪与 HF 短波带扫描/频谱；未签名本地构建。
+- `RT950-Flash-zh-1.9.11-win-x64.zip`：16,239,533 字节，SHA-256 `6e2d15bceeaf188fd15d0e8a67c248450490f8926cbe78f036b49bf8adc9de54`。内含 `RT950-Flash.exe`、同一份 `RT950-Pro-ZH.ffw` 与烧录说明/手册。
 - `RT950-Link-1.9.11-SHA256SUMS.txt`：以上三项的 SHA-256 清单。
 
 ## 本次更新
@@ -28,10 +28,12 @@
 
 - **ACARS 误报 not airband / 收不到数据修复（本次）**：电台 ACARS 屏在 App 通过 `ACARS_RX [1,f]` 覆写为航空频点后仍显示 `Slot A 131.450 AM` 与 `not airband`、电台状态行的频率字段仍是槽位旧频率；同时 App 握手若发现电台 ACARS 跟随的槽位频率不在 118–137 MHz（如刚开机槽 A 停在 FM 广播），会把该频率当作收听频率下发而被固件拒绝，导致页面无法开始收听/收不到数据。现电台以有效收听频率判断：`acars_slot_off_band`/`freq_text`/`uistate` 仅在无 App 覆写时跟随槽位频率，覆写为航空频点后显示该频点并进入监听中；App 握手对非航空波段的槽位频率不再镜像，改用输入框中的航空频点重新开始收听。另：真实 ACARS 信号在 131.450 MHz 实测可解出帧（午后约 15 分钟收到 1 条 ZH9534 数据报但 CRC 错），收不到数据也可能是该频点当时信号弱/无信号，页面「日志」与接收统计会显示收到的帧数、坏 CRC 与解析失败。
 
+- **消息历史留存、FT8 通联成功反馈与手动音频窗口（本次）**：① ACARS、CW 与 FT8/FT4/JS8 收到的消息不再只存在内存——App 用本机 SQLite（msg-history.db）保存历史，重新进入页面或重启 App 后仍显示（ACARS 最近 300 条、CW 最近 240 条、FT8/FT4/JS8 最近 4000 行/显示最近 60 个窗口）；FT8「清空」与 CW「清空显示」同时清除对应本机历史。② FT8 自动通联到达电台「完成」阶段时，页面统计行显示「✓ 通联成功 → 对方呼号」并弹出提示，同时保存一条通联记录；结果栏新增「通联记录」按钮，列出最近 120 条成功记录（时间、模式、本台→对方、频率、备注），本机保留最多 500 条。③ 移除 FT8 自动扫描窗口：音频窗口与 FT4/JS8 一样由用户手动选择（200–2400 Hz，默认 1000 Hz，步进 100 Hz），电台与 App 的预扫/轮换逻辑删除；链路 FT8 0x68 的 [1,…] 与 [3,…] 对窗口 0（旧的自动窗口）返回 BadArg，只接受 200–2400 Hz 的手动值。
+
 ## 校验与测试
 
-1. 覆盖安装：同一签名证书 `9aa874e7…`，`versionCode 10911`；「关于 → 固件配套」应显示 `1.9.11` / `pair374c8d748a3a`。DMR Decode 模式与解码屏需同时烧录配套 `1.9.11` 固件（或使用随包固件）。
-2. 烧录 Flasher 或 `.ffw`：日志应显示 `Ferrite 1.9.11 build pair374c8d748a3a (tx, layout 3), UNSIGNED: firmware.btf 955392 B`（镜像 954,356 字节 / 932.0 KB；加 15,832 字节 SSB 补丁与 64 字节头后 970,264 字节 ≤ 970,752 字节上限）。烧录后核对电台 `MENU 0 9 8` 版本行和构建号。
+1. 覆盖安装：同一签名证书 `9aa874e7…`，`versionCode 10911`；「关于 → 固件配套」应显示 `1.9.11` / `pair876ba3bc0cbd`。DMR Decode 模式与解码屏需同时烧录配套 `1.9.11` 固件（或使用随包固件）。
+2. 烧录 Flasher 或 `.ffw`：日志应显示 `Ferrite 1.9.11 build pair876ba3bc0cbd (tx, layout 3), UNSIGNED: firmware.btf 955392 B`（镜像 953,876 字节 / 931.5 KB；加 15,832 字节 SSB 补丁与 64 字节头后 970,264 字节 ≤ 970,752 字节上限）。烧录后核对电台 `MENU 0 9 8` 版本行和构建号。
 3. 已验证（打包机）：`ferrite-app --lib` 默认特性 1335 通过/1 忽略；`--features zh,app-hiram,app-wspr,ft8-rf` 1363 通过/1 忽略；`ferrite-core --lib` 588 通过；`ferrite-store --lib` 39 通过；`uft8` 47 通过/1 忽略；`ferrite-sim --test golden` 17 通过；固件构建 slowcheck/stackcheck/stallcheck/regcheck 通过；Android `assembleRelease` 通过；Console 配套构建通过并与固件 SHA-256 一致；Flasher ZIP 打包、`showcase/build.py` 与 `showcase/prepare_release.py` 签名/包名/版本/双语固件一致性校验通过。
 4. 实机验证（COM5，RT-950 Pro）：Decode=Off 时 DMR 监听请求返回 Busy，无记录；把 Decode 设为 DMR 后电台自行解码（439.950 MHz CC1，30 秒新增 26 条记录）；APRS 模式开启时同样可解码；FT8 屏（21.074 MHz USB）直接链路两次自动校准返回 `ft8cal: slope 3485 freq 7408 snr 20 blocks 17` 与 `slope 3525 freq 7384 snr 21 blocks 17`（修复前为 `failed (freq 9019 snr 9 blocks 17)`）；测试后电台恢复 Home / NFM / Decode Off；ACARS 实机（本次）：电台 ACARS 跟随槽 A 87.900 MHz 时显示 `not airband`，App 改用航空频点后电台 ACARS 屏显示 `131.450 AM · 0 条消息 · 监听中`（链路 `ACARS_RX []` 返回 active=1、131.450 MHz）。解码屏列表/详情与 Android 名称查询的实机检查步骤见 `android/TESTING-1.9.11.md`。
 5. 若 Flasher 提示 `no answer from the bootloader`，请确认选择 USB CH340 串口（不是蓝牙 COM 口），关闭其他占用串口的程序，并在提示的 30 秒内重启电台或按住 SIDE1+SIDE2 进入 bootloader。
