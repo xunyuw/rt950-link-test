@@ -1,5 +1,19 @@
 [
   {
+    "dir": "v1.9.13",
+    "tag": "rt950-link-v1.9.13",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.13 · DMR 呼号查询桥接修复、历史记录自动重查与详情说明文字清理",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.13.apk",
+      "RT950-Flash-zh-1.9.13-win-x64.zip",
+      "rt950-link-1.9.13.ffw",
+      "RT950-Link-1.9.13-SHA256SUMS.txt"
+    ],
+    "replace": true
+  },
+  {
     "dir": "v1.9.12",
     "tag": "rt950-link-v1.9.12",
     "target_commitish": "zh-cn",
