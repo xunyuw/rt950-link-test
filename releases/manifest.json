@@ -1,5 +1,19 @@
 [
   {
+    "dir": "v1.9.14",
+    "tag": "rt950-link-v1.9.14",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.14 · DMR 地图改为高德在线地图（Leaflet + 高德瓦片，WGS-84→GCJ-02）",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.14.apk",
+      "RT950-Flash-zh-1.9.14-win-x64.zip",
+      "rt950-link-1.9.14.ffw",
+      "RT950-Link-1.9.14-SHA256SUMS.txt"
+    ],
+    "replace": true
+  },
+  {
     "dir": "v1.9.13",
     "tag": "rt950-link-v1.9.13",
     "target_commitish": "zh-cn",
