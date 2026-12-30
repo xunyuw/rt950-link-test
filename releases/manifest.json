@@ -1,9 +1,23 @@
 [
   {
+    "dir": "v1.9.12",
+    "tag": "rt950-link-v1.9.12",
+    "target_commitish": "zh-cn",
+    "name": "rt950-link 1.9.12 · DMR 页移除同频中继候选、更新呼号库按钮移至页首（含 1.9.11 修复）",
+    "prerelease": false,
+    "assets": [
+      "RT950-Link-1.9.12.apk",
+      "RT950-Flash-zh-1.9.12-win-x64.zip",
+      "rt950-link-1.9.12.ffw",
+      "RT950-Link-1.9.12-SHA256SUMS.txt"
+    ],
+    "replace": true
+  },
+  {
     "dir": "v1.9.11",
     "tag": "rt950-link-v1.9.11",
     "target_commitish": "zh-cn",
-    "name": "rt950-link 1.9.11 · DMR 真实信号 MLSE 解码、电台解码屏与每槽位 Decode 解码模式",
+    "name": "rt950-link 1.9.11 · DMR 真实信号 MLSE 解码、电台解码屏、每槽位 Decode 解码模式与卫星过境上传修复",
     "prerelease": false,
     "assets": [
       "RT950-Link-1.9.11.apk",
